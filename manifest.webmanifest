@@ -1,0 +1,15 @@
+{
+  "name": "SIMEC - Sistema Integral de Mejora Continua",
+  "short_name": "SIMEC",
+  "description": "Planeador Gantt, minutas, recorridos 5S y reportes ejecutivos TYAASA / MOOSE.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f2a44",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icons/apple-touch-icon.svg", "sizes": "180x180", "type": "image/svg+xml" }
+  ]
+}
